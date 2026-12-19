@@ -99,6 +99,13 @@
   },
   {
     "dest": "nuget-sources",
+    "dest-filename": "gircore.secret-1.0.8.1.nupkg",
+    "sha512": "18045af59143d4733411e282883f61e92d48c0308d6009a4362aa433dedc2ad29434e771fc183bce54edf5931d11341a330b9ccea57cb6f64190d64e76c51173",
+    "url": "https://api.nuget.org/v3-flatcontainer/gircore.secret-1/0.8.1/gircore.secret-1.0.8.1.nupkg",
+    "type": "file"
+  },
+  {
+    "dest": "nuget-sources",
     "dest-filename": "jellyfin.sdk.2026.10.12.nupkg",
     "sha512": "2d54f15120ce2cfee1bda9ce2bac31fa0643bafaedc905a9f7c43b28a0b81d2193c86e6bb0261cffcb32288dd87cb43550d7e3291455f76590282e51be049427",
     "url": "https://api.nuget.org/v3-flatcontainer/jellyfin.sdk/2026.10.12/jellyfin.sdk.2026.10.12.nupkg",
@@ -323,16 +330,16 @@
   },
   {
     "dest": "nuget-sources",
-    "dest-filename": "netvips.native.linux-arm64.8.18.7.nupkg",
-    "sha512": "b8d625cb86c5e73fd32bc78ca3fd672ea862c9aac4e883cff36a83e3de8d8c00597404fa54535bce3be1bd8854cf6161a2516fa78b73721952069365b6d60927",
-    "url": "https://api.nuget.org/v3-flatcontainer/netvips.native.linux-arm64/8.18.7/netvips.native.linux-arm64.8.18.7.nupkg",
+    "dest-filename": "netvips.native.linux-arm64.8.18.8.nupkg",
+    "sha512": "73a677c75b1c7efaf72a4fac351242faa07e2b68fd7ea73967f62904dd1c472847b4fbc5c684a931cb6bd36de6876e884aa17734b82707213fb6dcddb8e28a7e",
+    "url": "https://api.nuget.org/v3-flatcontainer/netvips.native.linux-arm64/8.18.8/netvips.native.linux-arm64.8.18.8.nupkg",
     "type": "file"
   },
   {
     "dest": "nuget-sources",
-    "dest-filename": "netvips.native.linux-x64.8.18.7.nupkg",
-    "sha512": "e72972e8c5df5998e075e02db6503e9a61ad993c66da3f495e721517ce5079b3900bf3823312adefaa537c0ade14348a5179b4c84e41f0b62303a47d1ee5292b",
-    "url": "https://api.nuget.org/v3-flatcontainer/netvips.native.linux-x64/8.18.7/netvips.native.linux-x64.8.18.7.nupkg",
+    "dest-filename": "netvips.native.linux-x64.8.18.8.nupkg",
+    "sha512": "8e405d2fe3dfb9e107e280d62a6ba0e9cd1fd4bb9c0881d7d6ad7761e0420b41de858d03c00464bc6def6f423d4925c45a8f8aaef5fd9a82fc9eaaf0f03e852e",
+    "url": "https://api.nuget.org/v3-flatcontainer/netvips.native.linux-x64/8.18.8/netvips.native.linux-x64.8.18.8.nupkg",
     "type": "file"
   },
   {
@@ -379,37 +386,37 @@
   },
   {
     "dest": "nuget-sources",
-    "dest-filename": "system.io.abstractions.22.3.0.nupkg",
-    "sha512": "cecad3332d75c0545e3f4aa6920f12bd99782fd7a66d085d3e2ef713697454ba650d9a75377b0c82f9525234499049dee67df9a8f573c225986275dffa3e15c1",
-    "url": "https://api.nuget.org/v3-flatcontainer/system.io.abstractions/22.3.0/system.io.abstractions.22.3.0.nupkg",
+    "dest-filename": "system.io.abstractions.23.1.0.nupkg",
+    "sha512": "9c2915cfe8d88da17338e4a3947daec2c1a316a7bec41c60318503db59fdf5ee45aa59e7b68ee9c4c2a9ff37d5e4d34e21bea04b129c59f9b97c7aabdb8d689c",
+    "url": "https://api.nuget.org/v3-flatcontainer/system.io.abstractions/23.1.0/system.io.abstractions.23.1.0.nupkg",
     "type": "file"
   },
   {
     "dest": "nuget-sources",
-    "dest-filename": "testableio.system.io.abstractions.22.3.0.nupkg",
-    "sha512": "3192b6dbbd41e14c99f49ecb567aabe106bd701cd7d006865a5f415874f378c92023d6055872fea510ff5c722e1c9e61ea3b64035a27a793112d03d6c7cde3fa",
-    "url": "https://api.nuget.org/v3-flatcontainer/testableio.system.io.abstractions/22.3.0/testableio.system.io.abstractions.22.3.0.nupkg",
+    "dest-filename": "testableio.system.io.abstractions.23.1.0.nupkg",
+    "sha512": "ef2b5237390d3622ac87e9ba5e5a6d5015f8a63f6f4e86f93e45f3bab424979c5bac1bcc31b797dbf72e976630e89acd264b0e565fe5aa2bc100eb279fb5f374",
+    "url": "https://api.nuget.org/v3-flatcontainer/testableio.system.io.abstractions/23.1.0/testableio.system.io.abstractions.23.1.0.nupkg",
     "type": "file"
   },
   {
     "dest": "nuget-sources",
-    "dest-filename": "testableio.system.io.abstractions.wrappers.22.3.0.nupkg",
-    "sha512": "ecd570b4ac23ae995565ac0627264208e0751a4e96dda0d2f24ac3f629c92ce73f5069e5effe28edbd27ccda238d95c551c4b2817d9df3dfa1cc1255dbd76510",
-    "url": "https://api.nuget.org/v3-flatcontainer/testableio.system.io.abstractions.wrappers/22.3.0/testableio.system.io.abstractions.wrappers.22.3.0.nupkg",
+    "dest-filename": "testableio.system.io.abstractions.wrappers.23.1.0.nupkg",
+    "sha512": "2a1b3b0cfdaf2c75d6a53708bf5a28be6da2a5c1906edd53a620c218711b1edaefee1e4b1e738104040eafe93e2a612cf7f26c159d0f6a477b058691c02b231a",
+    "url": "https://api.nuget.org/v3-flatcontainer/testableio.system.io.abstractions.wrappers/23.1.0/testableio.system.io.abstractions.wrappers.23.1.0.nupkg",
     "type": "file"
   },
   {
     "dest": "nuget-sources",
-    "dest-filename": "testably.abstractions.filesystem.interface.10.4.0.nupkg",
-    "sha512": "7b80409e91394fcadcafb9d1688ac6d586cb1d767384db470cf8b6d0b5bca594ac78d5aab572e869510a65eb32ae86bd3f03e9b070c383ce55bc2c8a9affb41f",
-    "url": "https://api.nuget.org/v3-flatcontainer/testably.abstractions.filesystem.interface/10.4.0/testably.abstractions.filesystem.interface.10.4.0.nupkg",
+    "dest-filename": "testably.abstractions.filesystem.interface.11.1.0.nupkg",
+    "sha512": "3755c02434634416ea8710c737d4fc3d9176b5c8664e146cb99d16edc8ea1a2bac2271c54223bc8a6ed830eeb03d3da79c90ddba4a9c1ddc379698c8b6fe4712",
+    "url": "https://api.nuget.org/v3-flatcontainer/testably.abstractions.filesystem.interface/11.1.0/testably.abstractions.filesystem.interface.11.1.0.nupkg",
     "type": "file"
   },
   {
     "dest": "nuget-sources",
-    "dest-filename": "tmds.dbus.0.95.1.nupkg",
-    "sha512": "810f5e4db5daf92588ce678aae3443dcddead7c38e706c026c5cfeb75bc76c931e666587bfe79725464c9599d3faaa41076d50b3846cbd2e113972c2e90d6ca4",
-    "url": "https://api.nuget.org/v3-flatcontainer/tmds.dbus/0.95.1/tmds.dbus.0.95.1.nupkg",
+    "dest-filename": "tmds.dbus.0.95.2.nupkg",
+    "sha512": "7ac9c9813965455fc2fd61e25521c94f7b5dbc78728d456069398bbc3c99e2845e713f8c773d1a068ffeacae5a2d4c10491bc61887f90beabccac6f7ddd492af",
+    "url": "https://api.nuget.org/v3-flatcontainer/tmds.dbus/0.95.2/tmds.dbus.0.95.2.nupkg",
     "type": "file"
   }
 ]
