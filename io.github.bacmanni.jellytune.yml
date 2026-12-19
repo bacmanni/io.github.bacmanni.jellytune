@@ -38,8 +38,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/bacmanni/jellytune.git
-        commit: 48f78c7ee229652b471959cbaab73b713509c7c6
-        tag: v1.2.4
+        commit: 69960d9a2b3fffabc922f473c48513d0ceb35e51
+        tag: v1.2.6
       - gnome-nuget-sources.json
       - shared-nuget-sources.json
       
